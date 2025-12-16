@@ -1,0 +1,7 @@
+{
+  "name": "GORA Taxi",
+  "description": "Premium taxi service for Gothenburg. Reliable, fast, and secure.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
